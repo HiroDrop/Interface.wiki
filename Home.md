@@ -11,5 +11,5 @@ Welcome to the Interface wiki!
 [https://techbooster.org/android/device/12524/](https://techbooster.org/android/device/12524/)
 * [Android] Gyroscope ジャイロセンサー <br>
 [https://akira-watson.com/android/gyroscope.html](https://akira-watson.com/android/gyroscope.html)
-* [Android]端末が振られたことを加速度センサーから検出する 
-[http://wada811.blogspot.com/2013/12/android-shake-detection.html](http://wada811.blogspot.com/2013/12/android-shake-detection.html)
+* スマホが振られたのを検知してみる。 
+[http://a01.hatenablog.com/entry/2014/03/15/122911](http://a01.hatenablog.com/entry/2014/03/15/122911)
